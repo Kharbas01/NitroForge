@@ -1,0 +1,31 @@
+# ============================================================
+#  NitroForge 4K  —  Powered by Yuva
+#  Python 3.10+  (tested on Python 3.11 / Windows 11)
+#  Install:  py -m pip install -r requirements.txt
+# ============================================================
+
+# --- Next-generation animated GUI -------------------------------------
+PyQt6>=6.5.0
+PyQt6-Qt6>=6.5.0
+PyQt6-sip>=13.5.0
+
+# --- Beautiful CLI fallback (progress bars, tables, prompts) ----------
+rich>=13.7.0
+
+# --- Safer "in-place replace": send originals to the Recycle Bin ------
+Send2Trash>=1.8.2
+
+# --- Optional. The engine intentionally drives FFmpeg through raw
+#     subprocess pipes (-progress pipe:1) so that 50-100GB files are
+#     streamed frame-by-frame with zero RAM buffering. ffmpeg-python is
+#     listed only for users who want to extend the engine with graph
+#     building; nothing in this codebase imports it.
+# ffmpeg-python>=0.2.0
+
+# ======================================================================
+#  EXTERNAL (not pip) REQUIREMENT:
+#     FFmpeg + FFprobe builds with --enable-nvenc / --enable-cuda
+#     winget install "FFmpeg (Essentials Build)"
+#     ...or drop ffmpeg.exe + ffprobe.exe into ./bin/
+#  Plus an NVIDIA GPU (Maxwell 2nd gen or newer) with a current driver.
+# ======================================================================
